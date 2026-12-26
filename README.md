@@ -33,7 +33,7 @@ Folders are named after the figure or table they belong to.
 | Fig. S10 | `FigS10_metal_swapping_metastable` | Swapping runs for three metastable structures (a-c) | `metal_swapping.py` in each folder |
 | Fig. S11 | `FigS11_metal_swapping_stable` | Swapping runs for four stable structures (a-d) | `metal_swapping.py` in each folder |
 
-`jp5c04892_si_002_corrected.xlsx` is the published SI spreadsheet with the numbers behind the figures. The composition lists in sheets `Fig4` (part a) and `FigS6` are corrected to match the published figures; the row order and colors in `FigS1` are also fixed. All other sheets are unchanged.
+`jp5c04892_si_002_corrected.xlsx` is the published SI spreadsheet with the numbers behind the figures. The composition lists in sheets `Fig4` (part a) and `FigS6` are corrected to match the published figures and results. All other sheets are unchanged.
 
 ## File conventions
 
