@@ -4,7 +4,7 @@ Structures, data and Python code for:
 
 > S. K. A. Kumar, D. F. Sava Gallis, D. S. Sholl, "Computational Analysis of the Energetic Stability of High-Entropy Structures of a Prototypical Lanthanide-Based Metal-Organic Framework", *J. Phys. Chem. C* **2025**, 129, 19124-19133. https://doi.org/10.1021/acs.jpcc.5c04892
 
-The prototype MOF is REQDIB, with six metal sites per unit cell. The study covers all arrangements of up to five metals from two sets, Ce-Nd-Sm-Tb-Er and Pr-Nd-Sm-Tb-Er. Energies come from the machine-learned potentials CHGNet and M3GNet and from DFT.
+The prototype MOF is REQDIB, with six metal sites per unit cell. The study covers all arrangements of up to five metals from two sets, Ce-Nd-Sm-Tb-Er and Pr-Nd-Sm-Tb-Er. Energies come from the machine-learned potentials (CHGNet and M3GNet) and DFT.
 
 Folders are named after the figure or table they belong to.
 
@@ -69,16 +69,11 @@ pip install m3gnet==0.2.4 tensorflow==2.13.1 numpy==1.24.3 "ase<3.23"
 - **Relaxation, swapping and band gap scripts**: the input file names, index ranges and reference energies set inside these scripts are examples. Place the required files (structure files, or `vasprun.xml` for `vasp_bandgap.py`) in the same folder as the script and change the names to match.
 - **Structure generation**: structure numbers can differ between runs, so use the archives to match the published numbering.
 
-The notebooks were taken from the original analysis and reduced to the cells needed for each figure. File paths and output names were made general.
+The notebooks were taken from the original analysis with the file paths and output names made general.
 
 ## DFT settings
 
 VASP 5.4.4, PBEsol-D3(BJ), 520 eV cutoff, Gamma point only. Each structure was relaxed in three steps: fixed cell, flexible cell, fixed cell. The potentials were potpaw_PBE.54 C, H, O and La, and the `_3` versions for all other lanthanides. POTCAR files are licensed by VASP and are not included. The INCAR parameters are listed in the SI. 
-
-## Not included
-
-- DFT-relaxed structures for Fig. S9
-- CHGNet-relaxed Pr structures other than those for Fig. S4 (all energies are included)
 
 ## Citation
 
