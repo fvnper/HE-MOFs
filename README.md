@@ -73,9 +73,7 @@ The notebooks were taken from the original analysis and reduced to the cells nee
 
 ## DFT settings
 
-VASP 5.4.4, PBEsol-D3(BJ), 520 eV cutoff, Gamma point only. Each structure was relaxed in three steps: fixed cell, flexible cell, fixed cell. The potentials were potpaw_PBE.54 C, H, O and La, and the `_3` versions for all other lanthanides. POTCAR files are licensed by VASP and are not included.
-
-The INCAR parameters are listed in the SI. Two runs used different settings: Eu6 (Table S1) used `LREAL = .FALSE.`, and step 3 of Ce4SmEr (Fig. 7) was a single-point calculation with `EDIFF = 1E-6` and `PREC = Accurate`.
+VASP 5.4.4, PBEsol-D3(BJ), 520 eV cutoff, Gamma point only. Each structure was relaxed in three steps: fixed cell, flexible cell, fixed cell. The potentials were potpaw_PBE.54 C, H, O and La, and the `_3` versions for all other lanthanides. POTCAR files are licensed by VASP and are not included. The INCAR parameters are listed in the SI. 
 
 ## Not included
 
